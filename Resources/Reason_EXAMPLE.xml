@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:cim="http://iec.ch/TC57/2010/CIM-schema-cim15#"
+         xmlns:ftn="http://www.ftnydro.com/CIM15/2010/extension#">
+
+  <cim:MarketDocument rdf:ID="MDOC_001">
+    <cim:IdentifiedObject.name>DayAhead Market</cim:IdentifiedObject.name>
+    <cim:Document.createdDateTime>2025-10-01T12:00:00Z</cim:Document.createdDateTime>
+
+    <!-- reference na Reason -->
+    <cim:MarketDocument.Reason rdf:resource="#REASON_002"/>
+
+    <!-- reference na dve TimeSeries -->
+    <cim:MarketDocument.TimeSeries rdf:resource="#TTS_001"/>
+    <cim:MarketDocument.TimeSeries rdf:resource="#TTS_002"/>
+  </cim:MarketDocument>
+
+  <!-- Razlozi -->
+  <cim:Reason rdf:ID="REASON_001">
+    <cim:Reason.code>123</cim:Reason.code>
+    <cim:Reason.text>Greška u napajanju</cim:Reason.text>
+    <cim:IdentifiedObject.aliasName>TestAlias</cim:IdentifiedObject.aliasName>
+    <cim:IdentifiedObject.mRID>MRID_001</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>TestReason</cim:IdentifiedObject.name>
+  </cim:Reason>
+
+  <cim:Reason rdf:ID="REASON_002">
+    <cim:Reason.code>234</cim:Reason.code>
+    <cim:Reason.text>Greška na vodu</cim:Reason.text>
+    <cim:IdentifiedObject.aliasName>TestName</cim:IdentifiedObject.aliasName>
+    <cim:IdentifiedObject.mRID>MRID_002</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>TestReason2</cim:IdentifiedObject.name>
+  </cim:Reason>
+
+  <!-- BidTimeSeries objekti -->
+  <cim:BidTimeSeries rdf:ID="TTS_001">
+    <cim:IdentifiedObject.mRID>BTS_MRID_001</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Bid Series One</cim:IdentifiedObject.name>
+    <cim:TimeSeries.objectAggregation>GroupA</cim:TimeSeries.objectAggregation>
+    <cim:TimeSeries.product>Electricity</cim:TimeSeries.product>
+    <cim:TimeSeries.version>1.0</cim:TimeSeries.version>
+    <cim:BidTimeSeries.blockBid>true</cim:BidTimeSeries.blockBid>
+    <cim:BidTimeSeries.direction>UP</cim:BidTimeSeries.direction>
+    <cim:BidTimeSeries.divisible>false</cim:BidTimeSeries.divisible>
+  </cim:BidTimeSeries>
+
+  <cim:BidTimeSeries rdf:ID="TTS_002">
+    <cim:IdentifiedObject.mRID>BTS_MRID_002</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>Bid Series Two</cim:IdentifiedObject.name>
+    <cim:TimeSeries.objectAggregation>GroupB</cim:TimeSeries.objectAggregation>
+    <cim:TimeSeries.product>Gas</cim:TimeSeries.product>
+    <cim:TimeSeries.version>2.0</cim:TimeSeries.version>
+    <cim:BidTimeSeries.blockBid>true</cim:BidTimeSeries.blockBid>
+    <cim:BidTimeSeries.direction>UP</cim:BidTimeSeries.direction>
+    <cim:BidTimeSeries.divisible>false</cim:BidTimeSeries.divisible>
+  </cim:BidTimeSeries>
+
+</rdf:RDF>

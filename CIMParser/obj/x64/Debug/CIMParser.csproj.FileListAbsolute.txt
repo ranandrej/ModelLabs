@@ -1,0 +1,6 @@
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\bin64\CIMParser.dll
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\bin64\CIMParser.pdb
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\CIMParser\obj\x64\Debug\CIMParser.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\CIMParser\obj\x64\Debug\CIMParser.csproj.CopyComplete
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\CIMParser\obj\x64\Debug\CIMParser.dll
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\CIMParser\obj\x64\Debug\CIMParser.pdb

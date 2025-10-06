@@ -1,0 +1,62 @@
+﻿<delta id="0">
+  <operations>
+    <operation type="insert">
+      <ResourceDescriptions count="5">
+        <ResourceDescription>
+          <id gid="0x00000001ffffffff" type="REASON" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="MRID_001" />
+            <Property id="IDOBJ_NAME" value="TestReason" />
+            <Property id="IDOBJ_ALIASNAME" value="TestAlias" />
+            <Property id="REASON_CODE" value="123" />
+            <Property id="REASON_TEXT" value="Greška u napajanju" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000001fffffffe" type="REASON" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="MRID_002" />
+            <Property id="IDOBJ_NAME" value="TestReason2" />
+            <Property id="IDOBJ_ALIASNAME" value="TestName" />
+            <Property id="REASON_CODE" value="234" />
+            <Property id="REASON_TEXT" value="Greška na vodu" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000003ffffffff" type="MARKETDOCUMENT" />
+          <Properties>
+            <Property id="IDOBJ_NAME" value="DayAhead Market" />
+            <Property id="DOCUMENT_CREATEDDATETIME" value="638949240000000000" />
+            <Property id="MARKETDOCUMENT_REASON" value="0x00000001fffffffe" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000004ffffffff" type="BIDTIMESERIES" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="BTS_MRID_001" />
+            <Property id="IDOBJ_NAME" value="Bid Series One" />
+            <Property id="TIMESERIES_OBJECTAGGREAGATION" value="GroupA" />
+            <Property id="TIMESERIES_PRODUCT" value="Electricity" />
+            <Property id="TIMESERIES_VERSION" value="1.0" />
+            <Property id="BIDTIMESERIES_BLOCKBID" value="1" />
+            <Property id="BIDTIMESERIES_DIRECTION" value="UP" />
+            <Property id="BIDTIMESERIES_DIVISIBLE" value="0" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000004fffffffe" type="BIDTIMESERIES" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="BTS_MRID_002" />
+            <Property id="IDOBJ_NAME" value="Bid Series Two" />
+            <Property id="TIMESERIES_OBJECTAGGREAGATION" value="GroupB" />
+            <Property id="TIMESERIES_PRODUCT" value="Gas" />
+            <Property id="TIMESERIES_VERSION" value="2.0" />
+            <Property id="BIDTIMESERIES_BLOCKBID" value="1" />
+            <Property id="BIDTIMESERIES_DIRECTION" value="UP" />
+            <Property id="BIDTIMESERIES_DIVISIBLE" value="0" />
+          </Properties>
+        </ResourceDescription>
+      </ResourceDescriptions>
+    </operation>
+  </operations>
+</delta>

@@ -1,0 +1,129 @@
+2/25/2024 9:41:43 PM : Network Model Service Test Client is up and running...
+2/25/2024 9:41:43 PM : Result directory: ../Results
+2/25/2024 9:41:52 PM : Getting values method started.
+2/25/2024 9:41:52 PM : Failed to get model type code for DMS type: 0. Invalid DMS type
+2/25/2024 9:41:52 PM : Getting values method for entered id = 1 failed.
+	Failed to get model type code for DMS type: 0. Invalid DMS type
+2/25/2024 9:42:11 PM : Getting values method started.
+2/25/2024 9:42:11 PM : Failed to get model type code for DMS type: 0. Invalid DMS type
+2/25/2024 9:42:11 PM : Getting values method for entered id = 1 failed.
+	Failed to get model type code for DMS type: 0. Invalid DMS type
+2/25/2024 9:44:06 PM : Network Model Service Test Client is up and running...
+2/25/2024 9:44:06 PM : Result directory: ../Results
+2/25/2024 9:44:15 PM : Getting values method started.
+2/25/2024 9:44:15 PM : Failed to get model type code for DMS type: 0. Invalid DMS type
+2/25/2024 9:44:15 PM : Getting values method for entered id = 1 failed.
+	Failed to get model type code for DMS type: 0. Invalid DMS type
+2/25/2024 9:44:27 PM : Entering entity id failed. Please use hex (0x) or decimal format.
+2/25/2024 9:44:27 PM : GetValues failed. Input string was not in a correct format.
+2/25/2024 9:44:40 PM : Entering entity id failed. Please use hex (0x) or decimal format.
+2/25/2024 9:44:40 PM : GetValues failed. Input string was not in a correct format.
+2/25/2024 9:44:49 PM : Getting values method started.
+2/25/2024 9:44:49 PM : Failed to get model type code for DMS type: 0. Invalid DMS type
+2/25/2024 9:44:49 PM : Getting values method for entered id = 3 failed.
+	Failed to get model type code for DMS type: 0. Invalid DMS type
+3/3/2024 1:19:59 PM : Network Model Service Test Client is up and running...
+3/3/2024 1:19:59 PM : Result directory: ../Results
+3/3/2024 1:20:07 PM : Getting values method started.
+3/3/2024 1:20:07 PM : Failed to get model type code for DMS type: 0. Invalid DMS type
+3/3/2024 1:20:07 PM : Getting values method for entered id = 1 failed.
+	Failed to get model type code for DMS type: 0. Invalid DMS type
+3/4/2024 8:29:28 PM : Network Model Service Test Client is up and running...
+3/4/2024 8:29:28 PM : Result directory: ../Results
+3/4/2024 8:29:44 PM : Getting values method started.
+3/4/2024 8:29:45 PM : Getting values method successfully finished.
+3/4/2024 8:31:45 PM : Network Model Service Test Client is up and running...
+3/4/2024 8:31:45 PM : Result directory: ../Results
+3/4/2024 8:32:01 PM : Getting values method started.
+3/4/2024 8:32:02 PM : Getting values method successfully finished.
+3/6/2024 10:10:58 AM : Network Model Service Test Client is up and running...
+3/6/2024 10:10:58 AM : Result directory: ../Results
+3/6/2024 10:12:20 AM : Getting related values method started.
+3/6/2024 10:12:22 AM : Getting related values method successfully finished.
+3/6/2024 8:19:12 PM : Network Model Service Test Client is up and running...
+3/6/2024 8:19:12 PM : Result directory: ../Results
+3/6/2024 8:19:48 PM : Getting related values method started.
+3/6/2024 8:20:04 PM : Getting related values method  failed for sourceGlobalId = 100000001 and association (propertyId = REASON_TSS, type = 0). Reason: Getting related values for resource with ID = 0x0000000005f5e101 failed. Failed to get related values for source GID = 0x0000000005f5e101. Entity  (GID = 0x0000000005f5e101) does not exist..
+3/6/2024 8:20:57 PM : Getting related values method started.
+3/6/2024 8:21:30 PM : Getting related values method  failed for sourceGlobalId = 100000001 and association (propertyId = REASON_MARKETDOCUMENTS, type = 0). Reason: Getting related values for resource with ID = 0x0000000005f5e101 failed. Failed to get related values for source GID = 0x0000000005f5e101. Entity  (GID = 0x0000000005f5e101) does not exist..
+3/6/2024 8:27:48 PM : Network Model Service Test Client is up and running...
+3/6/2024 8:27:48 PM : Result directory: ../Results
+3/6/2024 8:28:24 PM : Getting related values method started.
+3/6/2024 8:31:45 PM : Network Model Service Test Client is up and running...
+3/6/2024 8:31:45 PM : Result directory: ../Results
+3/6/2024 8:31:48 PM : Apply update method started.
+3/6/2024 8:31:49 PM : Apply update method finished. 
+Update result: Failed
+Message: Applying delta to network model failed. Failed to insert entity (GID = 0x0000000500000010) into model. Unknown property id = BIDTIMESERIES_MINACTQUANTITY for entity (GID = 0x0000000500000010)..
+GlobalId pairs:
+Client globalId: 0x00000001ffffffff	 - Server globalId: 0x0000000100000010
+Client globalId: 0x00000002ffffffff	 - Server globalId: 0x0000000200000010
+Client globalId: 0x00000003ffffffff	 - Server globalId: 0x0000000300000010
+Client globalId: 0x00000004ffffffff	 - Server globalId: 0x0000000400000010
+Client globalId: 0x00000005ffffffff	 - Server globalId: 0x0000000500000010
+
+3/6/2024 8:33:06 PM : Getting related values method started.
+3/6/2024 8:33:06 PM : Getting related values method successfully finished.
+3/6/2024 8:35:20 PM : Getting related values method started.
+3/6/2024 8:35:20 PM : Getting related values method successfully finished.
+3/6/2024 8:36:54 PM : Network Model Service Test Client is up and running...
+3/6/2024 8:36:54 PM : Result directory: ../Results
+3/6/2024 8:37:20 PM : Apply update method started.
+3/6/2024 8:37:22 PM : Apply update method finished. 
+Update result: Failed
+Message: Applying delta to network model failed. Failed to insert entity (GID = 0x0000000500000014) into model. Unknown property id = BIDTIMESERIES_MINACTQUANTITY for entity (GID = 0x0000000500000014)..
+GlobalId pairs:
+Client globalId: 0x00000001ffffffff	 - Server globalId: 0x0000000100000014
+Client globalId: 0x00000002ffffffff	 - Server globalId: 0x0000000200000014
+Client globalId: 0x00000003ffffffff	 - Server globalId: 0x0000000300000014
+Client globalId: 0x00000004ffffffff	 - Server globalId: 0x0000000400000013
+Client globalId: 0x00000005ffffffff	 - Server globalId: 0x0000000500000014
+
+3/6/2024 8:37:46 PM : Getting related values method started.
+3/6/2024 8:37:46 PM : Getting related values method successfully finished.
+9/28/2025 12:00:15 PM : Network Model Service Test Client is up and running...
+9/28/2025 12:00:15 PM : Result directory: ../Results
+9/28/2025 12:00:33 PM : Getting values method started.
+9/28/2025 12:00:33 PM : Failed to get model type code for DMS type: 0. Invalid DMS type
+9/28/2025 12:00:33 PM : Getting values method for entered id = 2 failed.
+	Failed to get model type code for DMS type: 0. Invalid DMS type
+9/29/2025 11:40:53 PM : Network Model Service Test Client is up and running...
+9/29/2025 11:40:53 PM : Result directory: ../Results
+9/29/2025 11:42:04 PM : Getting values method started.
+9/29/2025 11:42:04 PM : Failed to get model type code for DMS type: 0. Invalid DMS type
+9/29/2025 11:42:04 PM : Getting values method for entered id = 104 failed.
+	Failed to get model type code for DMS type: 0. Invalid DMS type
+9/29/2025 11:42:32 PM : Getting values method started.
+9/29/2025 11:42:32 PM : Failed to get model type code for DMS type: 0. Invalid DMS type
+9/29/2025 11:42:32 PM : Getting values method for entered id = 1152921504606847236 failed.
+	Failed to get model type code for DMS type: 0. Invalid DMS type
+9/29/2025 11:46:11 PM : Network Model Service Test Client is up and running...
+9/29/2025 11:46:11 PM : Result directory: ../Results
+9/29/2025 11:46:16 PM : Getting values method started.
+9/29/2025 11:46:21 PM : Getting values method for entered id = 12884901889 failed.
+	Could not connect to net.tcp://localhost:10000/NetworkModelService/GDA/. The connection attempt lasted for a time span of 00:00:04.1081056. TCP error code 10061: No connection could be made because the target machine actively refused it 127.0.0.1:10000. 
+9/30/2025 11:29:23 AM : Network Model Service Test Client is up and running...
+9/30/2025 11:29:23 AM : Result directory: ../Results
+9/30/2025 11:30:43 AM : Getting values method started.
+9/30/2025 11:30:43 AM : Failed to get model type code for DMS type: 0. Invalid DMS type
+9/30/2025 11:30:43 AM : Getting values method for entered id = 1441151880758624257 failed.
+	Failed to get model type code for DMS type: 0. Invalid DMS type
+9/30/2025 11:31:22 AM : Getting values method started.
+9/30/2025 11:31:22 AM : Getting values method successfully finished.
+9/30/2025 11:31:40 AM : Apply update method started.
+9/30/2025 11:31:40 AM : Apply update method finished. 
+Update result: Succeeded
+Message: Applying delta to network model successfully finished.
+GlobalId pairs:
+Client globalId: 0x00000001ffffffff	 - Server globalId: 0x0000000100000007
+Client globalId: 0x00000002ffffffff	 - Server globalId: 0x0000000200000007
+Client globalId: 0x00000003ffffffff	 - Server globalId: 0x0000000300000007
+Client globalId: 0x00000004ffffffff	 - Server globalId: 0x0000000400000007
+Client globalId: 0x00000005ffffffff	 - Server globalId: 0x0000000500000007
+
+9/30/2025 11:33:24 AM : Getting values method started.
+9/30/2025 11:33:24 AM : Getting values method successfully finished.
+9/30/2025 2:36:16 PM : Network Model Service Test Client is up and running...
+9/30/2025 2:36:16 PM : Result directory: ../Results
+9/30/2025 2:38:10 PM : Getting values method started.
+9/30/2025 2:38:10 PM : Getting values method successfully finished.

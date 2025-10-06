@@ -1,0 +1,194 @@
+﻿<delta id="0">
+  <operations>
+    <operation type="insert">
+      <ResourceDescriptions count="15">
+        <ResourceDescription>
+          <id gid="0x00000001ffffffff" type="REASON" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="Reason1" />
+            <Property id="IDOBJ_NAME" value="Reason1" />
+            <Property id="IDOBJ_ALIASNAME" value="Reason1" />
+            <Property id="REASON_CODE" value="ReasonCode1" />
+            <Property id="REASON_TEXT" value="ReasonText1" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000001fffffffe" type="REASON" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="Reason2" />
+            <Property id="IDOBJ_NAME" value="Reason2" />
+            <Property id="IDOBJ_ALIASNAME" value="Reason2" />
+            <Property id="REASON_CODE" value="ReasonCode2" />
+            <Property id="REASON_TEXT" value="ReasonText2" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000001fffffffd" type="REASON" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="Reason3" />
+            <Property id="IDOBJ_NAME" value="Reason3" />
+            <Property id="IDOBJ_ALIASNAME" value="Reason3" />
+            <Property id="REASON_CODE" value="ReasonCode3" />
+            <Property id="REASON_TEXT" value="ReasonText3" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000002ffffffff" type="PROCESS" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="Process1" />
+            <Property id="IDOBJ_NAME" value="Process1" />
+            <Property id="IDOBJ_ALIASNAME" value="Process1" />
+            <Property id="PROCESS_CLASSIFICATIONTYPE" value="classificationType1" />
+            <Property id="PROCESS_PROCESSTYPE" value="ProcessType1" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000002fffffffe" type="PROCESS" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="Process2" />
+            <Property id="IDOBJ_NAME" value="Process2" />
+            <Property id="IDOBJ_ALIASNAME" value="Process2" />
+            <Property id="PROCESS_CLASSIFICATIONTYPE" value="classificationType2" />
+            <Property id="PROCESS_PROCESSTYPE" value="ProcessType2" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000002fffffffd" type="PROCESS" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="Process3" />
+            <Property id="IDOBJ_NAME" value="Process3" />
+            <Property id="IDOBJ_ALIASNAME" value="Process3" />
+            <Property id="PROCESS_CLASSIFICATIONTYPE" value="classificationType3" />
+            <Property id="PROCESS_PROCESSTYPE" value="ProcessType3" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000003ffffffff" type="MARKETDOCUMENT" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="MarketDocument1" />
+            <Property id="IDOBJ_NAME" value="MarketDocument1" />
+            <Property id="IDOBJ_ALIASNAME" value="MarketDocument1" />
+            <Property id="DOCUMENT_CREATEDDATETIME" value="637501860000000000" />
+            <Property id="DOCUMENT_LASTMODIFIEDDATETIME" value="638526564000000000" />
+            <Property id="DOCUMENT_REVISIONNUMBER" value="RevisionNumber1" />
+            <Property id="DOCUMENT_SUBJECT" value="Subject1" />
+            <Property id="DOCUMENT_TITLE" value="MarketTitle1" />
+            <Property id="DOCUMENT_TYPE" value="MarketType1" />
+            <Property id="MARKETDOCUMENT_PROCESS" value="0x00000002ffffffff" />
+            <Property id="MARKETDOCUMENT_REASON" value="0x00000001ffffffff" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000003fffffffe" type="MARKETDOCUMENT" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="MarketDocument2" />
+            <Property id="IDOBJ_NAME" value="MarketDocument2" />
+            <Property id="IDOBJ_ALIASNAME" value="MarketDocument2" />
+            <Property id="DOCUMENT_CREATEDDATETIME" value="637453476000000000" />
+            <Property id="DOCUMENT_LASTMODIFIEDDATETIME" value="638396964000000000" />
+            <Property id="DOCUMENT_REVISIONNUMBER" value="RevisionNumber2" />
+            <Property id="DOCUMENT_SUBJECT" value="Subject2" />
+            <Property id="DOCUMENT_TITLE" value="MarketTitle2" />
+            <Property id="DOCUMENT_TYPE" value="MarketType2" />
+            <Property id="MARKETDOCUMENT_PROCESS" value="0x00000002fffffffe" />
+            <Property id="MARKETDOCUMENT_REASON" value="0x00000001fffffffe" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000003fffffffd" type="MARKETDOCUMENT" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="MarketDocument3" />
+            <Property id="IDOBJ_NAME" value="MarketDocument3" />
+            <Property id="IDOBJ_ALIASNAME" value="MarketDocument3" />
+            <Property id="DOCUMENT_CREATEDDATETIME" value="637063812000000000" />
+            <Property id="DOCUMENT_LASTMODIFIEDDATETIME" value="638210340000000000" />
+            <Property id="DOCUMENT_REVISIONNUMBER" value="RevisionNumber3" />
+            <Property id="DOCUMENT_SUBJECT" value="Subject3" />
+            <Property id="DOCUMENT_TITLE" value="MarketTitle3" />
+            <Property id="DOCUMENT_TYPE" value="MarketType3" />
+            <Property id="MARKETDOCUMENT_PROCESS" value="0x00000002fffffffd" />
+            <Property id="MARKETDOCUMENT_REASON" value="0x00000001fffffffd" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000004ffffffff" type="BIDTIMESERIES" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="BidTimeSeries1" />
+            <Property id="IDOBJ_NAME" value="BidTimeSeries1" />
+            <Property id="IDOBJ_ALIASNAME" value="BidTimeSeries1" />
+            <Property id="TIMESERIES_OBJECTAGGREAGATION" value="OBJAGG1" />
+            <Property id="TIMESERIES_PRODUCT" value="BTSProduct1" />
+            <Property id="TIMESERIES_VERSION" value="BTSVersion1" />
+            <Property id="TIMESERIES_REASON" value="0x00000001ffffffff" />
+            <Property id="TIMESERIES_MARKETDOCUMENT" value="0x00000003ffffffff" />
+            <Property id="BIDTIMESERIES_BLOCKBID" value="1" />
+            <Property id="BIDTIMESERIES_DIRECTION" value="Right" />
+            <Property id="BIDTIMESERIES_DIVISIBLE" value="1" />
+            <Property id="BIDTIMESERIES_LINKBIDSID" value="LBID1" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000004fffffffe" type="BIDTIMESERIES" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="BidTimeSeries2" />
+            <Property id="IDOBJ_NAME" value="BidTimeSeries2" />
+            <Property id="IDOBJ_ALIASNAME" value="BidTimeSeries2" />
+            <Property id="TIMESERIES_OBJECTAGGREAGATION" value="OBJAGG2" />
+            <Property id="TIMESERIES_PRODUCT" value="BTSProduct2" />
+            <Property id="TIMESERIES_VERSION" value="BTSVersion2" />
+            <Property id="TIMESERIES_REASON" value="0x00000001ffffffff" />
+            <Property id="TIMESERIES_MARKETDOCUMENT" value="0x00000003fffffffe" />
+            <Property id="BIDTIMESERIES_BLOCKBID" value="0" />
+            <Property id="BIDTIMESERIES_DIRECTION" value="Left" />
+            <Property id="BIDTIMESERIES_DIVISIBLE" value="1" />
+            <Property id="BIDTIMESERIES_LINKBIDSID" value="LBID2" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000004fffffffd" type="BIDTIMESERIES" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="BidTimeSeries3" />
+            <Property id="IDOBJ_NAME" value="BidTimeSeries3" />
+            <Property id="IDOBJ_ALIASNAME" value="BidTimeSeries3" />
+            <Property id="TIMESERIES_OBJECTAGGREAGATION" value="OBJAGG3" />
+            <Property id="TIMESERIES_PRODUCT" value="BTSProduct3" />
+            <Property id="TIMESERIES_VERSION" value="BTSVersion3" />
+            <Property id="TIMESERIES_REASON" value="0x00000001fffffffd" />
+            <Property id="TIMESERIES_MARKETDOCUMENT" value="0x00000003fffffffd" />
+            <Property id="BIDTIMESERIES_BLOCKBID" value="0" />
+            <Property id="BIDTIMESERIES_DIRECTION" value="Up" />
+            <Property id="BIDTIMESERIES_DIVISIBLE" value="0" />
+            <Property id="BIDTIMESERIES_LINKBIDSID" value="LBID3" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000005ffffffff" type="MEASUREMENTPOINT" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="MeasurementPoint1" />
+            <Property id="IDOBJ_NAME" value="MeasurementPoint1" />
+            <Property id="IDOBJ_ALIASNAME" value="MeasurementPoint1" />
+            <Property id="MEASUREMENTPOINT_TS" value="0x00000004ffffffff" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000005fffffffe" type="MEASUREMENTPOINT" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="MeasurementPoint2" />
+            <Property id="IDOBJ_NAME" value="MeasurementPoint2" />
+            <Property id="IDOBJ_ALIASNAME" value="MeasurementPoint2" />
+            <Property id="MEASUREMENTPOINT_TS" value="0x00000004fffffffe" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000005fffffffd" type="MEASUREMENTPOINT" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="MeasurementPoint3" />
+            <Property id="IDOBJ_NAME" value="MeasurementPoint3" />
+            <Property id="IDOBJ_ALIASNAME" value="MeasurementPoint3" />
+            <Property id="MEASUREMENTPOINT_TS" value="0x00000004fffffffd" />
+          </Properties>
+        </ResourceDescription>
+      </ResourceDescriptions>
+    </operation>
+  </operations>
+</delta>

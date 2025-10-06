@@ -1,0 +1,111 @@
+## Visual Studio 2019 / .NET / C#
+
+# Build results
+
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.userprefs
+
+# Visual Studio 2019 auto files
+.vs/
+.vscode/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+*.psmdcp
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.coverage
+*.coveragexml
+*.testsettings
+*.runsettings
+
+# Roslyn cache
+*.ide/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Rider
+.idea/
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Publish files
+publish/
+*.Publish.xml
+*.pubxml
+*.pubxml.user
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+
+# Database files
+*.mdf
+*.ldf
+*.dbmdl
+
+# Azure
+PublishProfiles/
+*.azurePubxml
+*.azurePubxml.user
+
+# Docker
+**/Dockerfile
+**/docker-compose*.yml
+**/docker-compose*.override.yml
+
+# OS specific
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# JetBrains Rider / ReSharper caches
+.idea/
+*.sln.iml
+
+# Other
+*.swp
+*.lock.json
+project.lock.json
+project.fragment.lock.json
+
+# Paket dependency manager
+.paket/
+paket-files/
+
+# Visual Studio Code
+.vscode/
+.history/
+*.code-workspace
+
+# StyleCop
+StyleCopReport.xml
+
+# Local configuration
+appsettings.Development.json
+secrets.json
+.env

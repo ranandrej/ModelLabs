@@ -1,0 +1,14 @@
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\bin64\FTN.Services.NetworkModelService.dll
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\bin64\FTN.Services.NetworkModelService.pdb
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\NetworkModelService\obj\x64\Debug\NetworkModelService.csproj.AssemblyReference.cache
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\NetworkModelService\obj\x64\Debug\NetworkModelService.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\NetworkModelService\obj\x64\Debug\NetworkModelService.csproj.CopyComplete
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\NetworkModelService\obj\x64\Debug\FTN.Services.NetworkModelService.dll
+C:\Users\Korisnik\Downloads\ModelLabs\ModelLabs\NetworkModelService\obj\x64\Debug\FTN.Services.NetworkModelService.pdb
+C:\Users\Korisnik\Desktop\ModelLabs\bin64\FTN.Services.NetworkModelService.dll
+C:\Users\Korisnik\Desktop\ModelLabs\bin64\FTN.Services.NetworkModelService.pdb
+C:\Users\Korisnik\Desktop\ModelLabs\NetworkModelService\obj\x64\Debug\NetworkModelService.csproj.AssemblyReference.cache
+C:\Users\Korisnik\Desktop\ModelLabs\NetworkModelService\obj\x64\Debug\NetworkModelService.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\ModelLabs\NetworkModelService\obj\x64\Debug\NetworkModelService.csproj.CopyComplete
+C:\Users\Korisnik\Desktop\ModelLabs\NetworkModelService\obj\x64\Debug\FTN.Services.NetworkModelService.dll
+C:\Users\Korisnik\Desktop\ModelLabs\NetworkModelService\obj\x64\Debug\FTN.Services.NetworkModelService.pdb
